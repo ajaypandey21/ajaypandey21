@@ -20,7 +20,6 @@ and add Generative AI features on top: RAG pipelines, LLM assistants and AI agen
 - 🏭 Worked across **B2B e-commerce, HR technology (HRMS), enterprise workflow apps and low-code platforms**
 - 🤖 **Generative AI** features: LLM chat assistants, RAG with embeddings and vector databases, and AI agents
 - 💳 **Payment gateway integration, authentication, admin systems, technical SEO and Core Web Vitals**
-- 📫 Open to **Full Stack Developer, AI Engineer and Generative AI** roles. Reach me on [LinkedIn](https://www.linkedin.com/in/ajaypandey21/)
 
 ---
 
